@@ -1,0 +1,15 @@
+{
+    "name": "local/pdf2vid",
+    "description": "PDF to video converter Moodle Plugin",
+    "type": "library",
+    "require": {
+        "smalot/pdfparser": "^2.12"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Hannah"
+        }
+    ],
+    "minimum-stability": "stable"
+}

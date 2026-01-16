@@ -1,0 +1,11 @@
+# Moodle runtime data
+moodledata/
+
+# XAMPP / local environment
+.htaccess
+config.php
+
+# OS files
+.DS_Store
+Thumbs.db
+.env
